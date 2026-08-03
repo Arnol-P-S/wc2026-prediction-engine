@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wc2026-prediction-engine"
+version = "1.0.0"
+description = "Elo and Dixon-Coles Poisson match prediction engine for the 2026 FIFA World Cup, blended with de-vigged bookmaker odds."
+readme = "README.md"
+authors = [{ name = "Arnol P S" }]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+keywords = ["football", "soccer", "poisson", "dixon-coles", "elo", "forecasting", "world-cup"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Operating System :: OS Independent",
+    "Typing :: Typed",
+]
+dependencies = ["openpyxl==3.1.5"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2", "ruff==0.15.0"]
+
+[project.urls]
+Homepage = "https://github.com/Arnol-P-S/wc2026-prediction-engine"
+Repository = "https://github.com/Arnol-P-S/wc2026-prediction-engine"
+Issues = "https://github.com/Arnol-P-S/wc2026-prediction-engine/issues"
+
+[project.scripts]
+wc2026 = "wc2026.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wc2026"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "docs", "results", "README.md", "LICENSE", "pyproject.toml"]
+
+[tool.ruff]
+line-length = 90
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "RUF"]
+ignore = [
+    # The dataset modules are long literal tables; one entry per line is the point.
+    "E501",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"src/wc2026/dataset/*" = ["RUF001", "RUF003"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
