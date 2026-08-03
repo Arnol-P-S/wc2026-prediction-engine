@@ -1,0 +1,105 @@
+match,date,fixture,pick,scorer_pick,actual,actual_scorers,res_pick,res_actual,outcome_hit,exact_hit,scorer_hit,res_hit,points,p_predicted_bucket,brier,rps,logloss
+1,2026-06-11,Mexico vs South Africa,2-0,Armando Gonzalez,2-0,Julian Quinones; Raul Jimenez,,,1,1,0,0,30,0.921,0.012,0.003,0.082
+2,2026-06-11,South Korea vs Czechia,1-0,Son Heung-min,2-1,Hwang In-beom; Oh Hyeon-gyu; Ladislav Krejci,,,1,0,0,0,10,0.379,0.586,0.224,0.97
+3,2026-06-12,Canada vs Bosnia,1-0,Jonathan David,1-1,Cyle Larin; Jovo Lukic,,,0,0,0,0,0,0.299,0.822,0.165,1.208
+4,2026-06-12,USA vs Paraguay,2-0,Folarin Balogun,4-1,Folarin Balogun; Gio Reyna; Damian Bobadilla; Mauricio Magalhaes,,,1,0,1,0,20,0.429,0.5,0.186,0.847
+5,2026-06-13,Qatar vs Switzerland,1-2,Breel Embolo,1-1,Breel Embolo,,,0,0,1,0,10,0.215,1.135,0.259,1.538
+6,2026-06-13,Brazil vs Morocco,2-0,Vinicius Junior,1-1,Vinicius Junior; Ismael Saibari,,,0,0,1,0,10,0.33,0.72,0.136,1.109
+7,2026-06-13,Haiti vs Scotland,0-2,Scott McTominay,0-1,John McGinn,,,1,0,0,0,10,0.639,0.207,0.07,0.447
+8,2026-06-13,Australia vs Turkey,1-2,Kenan Yildiz,2-0,Nestory Irankunda; Connor Metcalfe,,,0,0,0,0,0,0.243,0.859,0.357,1.413
+9,2026-06-14,Germany vs Curacao,4-0,Kai Havertz,7-1,Felix Nmecha; Livano Comenencia; Nico Schlotterbeck; Kai Havertz; Jamal Musiala; Nathaniel Brown; Deniz Undav,,,1,0,1,0,20,0.92,0.011,0.003,0.083
+10,2026-06-14,Netherlands vs Japan,1-0,Memphis Depay,2-2,Virgil van Dijk; Crysencio Summerville; Keito Nakamura; Daichi Kamada,,,0,0,0,0,0,0.334,0.676,0.116,1.097
+11,2026-06-14,Ivory Coast vs Ecuador,0-1,Enner Valencia,1-0,Amad Diallo,,,0,0,0,0,0,0.189,0.987,0.415,1.665
+12,2026-06-14,Sweden vs Tunisia,1-1,Viktor Gyokeres,5-1,Yasin Ayari; Alexander Isak; Viktor Gyokeres; Mattias Svanberg; Omar Rekik,,,0,0,1,0,10,0.423,0.514,0.186,0.859
+13,2026-06-15,Spain vs Cape Verde,3-0,Mikel Oyarzabal,0-0,,,,0,0,0,0,0,0.079,1.66,0.406,2.543
+14,2026-06-15,Belgium vs Egypt,1-0,Kevin De Bruyne,1-1,Mohamed Hany; Emam Ashour,,,0,0,0,0,0,0.293,0.863,0.182,1.228
+15,2026-06-15,Saudi Arabia vs Uruguay,0-2,Darwin Nunez,1-1,Abdulelah Al Amri; Maxi Araujo,,,0,0,0,0,0,0.251,1.008,0.223,1.383
+16,2026-06-15,Iran vs New Zealand,1-0,Mehdi Taremi,2-2,Ramin Rezaeian; Mohammad Mohebi; Eli Just,,,0,0,0,0,0,0.322,0.779,0.159,1.134
+17,2026-06-16,France vs Senegal,1-0,Kylian Mbappe,3-1,Kylian Mbappe; Bradley Barcola; Ibrahim Mbaye,,,1,0,1,0,20,0.638,0.208,0.071,0.45
+18,2026-06-16,Iraq vs Norway,0-2,Erling Haaland,1-4,Aymen Hussein; Erling Haaland; Leo Skiri Ostigard,,,1,0,1,0,20,0.793,0.072,0.022,0.232
+19,2026-06-16,Argentina vs Algeria,2-0,Julian Alvarez,3-0,Lionel Messi,,,1,0,0,0,10,0.697,0.146,0.05,0.361
+20,2026-06-16,Austria vs Jordan,1-0,Marko Arnautovic,3-1,Romano Schmid; Marko Arnautovic; Yazan Al-Arab; Ali Olwan,,,1,0,1,0,20,0.66,0.187,0.062,0.416
+21,2026-06-17,Portugal vs DR Congo,2-0,Cristiano Ronaldo,1-1,Joao Neves; Yoane Wissa,,,0,0,0,0,0,0.18,1.26,0.294,1.715
+22,2026-06-17,England vs Croatia,1-1,Harry Kane,4-2,Harry Kane; Jude Bellingham; Marcus Rashford; Petar Musa; Martin Baturina,,,0,0,1,0,10,0.559,0.304,0.108,0.582
+23,2026-06-17,Ghana vs Panama,1-2,Jose Fajardo,1-0,Caleb Yirenkyi,,,0,0,0,0,0,0.288,0.762,0.325,1.245
+24,2026-06-17,Uzbekistan vs Colombia,0-2,Luis Diaz,1-3,Jaminton Campaz; Luis Diaz; Daniel Munoz; Abbosbek Fayzullaev,,,1,0,1,0,20,0.714,0.135,0.043,0.337
+25,2026-06-18,Czechia vs South Africa,2-0,Patrik Schick,1-1,Michal Sadilek; Teboho Mokoena,,,0,0,0,0,0,0.374,0.625,0.116,0.983
+26,2026-06-18,Switzerland vs Bosnia,2-0,Breel Embolo,4-1,Ruben Vargas; Johan Manzambi; Granit Xhaka; Ermin Mahmic,,,1,0,0,0,10,0.71,0.138,0.045,0.343
+27,2026-06-18,Canada vs Qatar,2-0,Jonathan David,6-0,Cyle Larin; Jonathan David; Nathan-Dylan Saliba; Mohammed Al-Manai,,,1,0,1,0,20,0.744,0.107,0.035,0.296
+28,2026-06-18,Mexico vs South Korea,1-0,Raul Jimenez,1-0,Luis Romo,,,1,1,0,0,30,0.51,0.375,0.133,0.674
+29,2026-06-19,USA vs Australia,1-0,Folarin Balogun,2-0,Alex Freeman; Cameron Burgess,,,1,0,0,0,10,0.48,0.411,0.157,0.734
+30,2026-06-19,Scotland vs Morocco,0-1,Brahim Diaz,0-1,Ismael Saibari,,,1,1,0,0,30,0.545,0.33,0.112,0.607
+31,2026-06-19,Brazil vs Haiti,3-0,Raphinha,3-0,Matheus Cunha; Vinicius Junior,,,1,1,0,0,30,0.865,0.03,0.01,0.145
+32,2026-06-19,Turkey vs Paraguay,1-1,Kenan Yildiz,0-1,Matias Galarza,,,0,0,0,0,0,0.211,0.938,0.406,1.557
+33,2026-06-20,Netherlands vs Sweden,2-1,Cody Gakpo,5-1,Brian Brobbey; Cody Gakpo; Crysencio Summerville; Anthony Elanga,,,1,0,1,0,20,0.604,0.248,0.086,0.504
+34,2026-06-20,Germany vs Ivory Coast,2-0,Kai Havertz,2-1,Deniz Undav; Franck Kessie,,,1,0,0,0,10,0.587,0.267,0.094,0.533
+35,2026-06-20,Ecuador vs Curacao,3-0,Enner Valencia,0-0,,,,0,0,0,0,0,0.162,1.323,0.31,1.821
+36,2026-06-20,Tunisia vs Japan,0-2,Ayase Ueda,0-4,Daichi Kamada; Ayase Ueda; Junya Ito,,,1,0,1,0,20,0.626,0.231,0.074,0.469
+37,2026-06-21,Spain vs Saudi Arabia,2-0,Mikel Oyarzabal,4-0,Lamine Yamal; Mikel Oyarzabal; Hassan Tambakti,,,1,0,1,0,20,0.869,0.028,0.009,0.141
+38,2026-06-21,Belgium vs Iran,2-0,Kevin De Bruyne,0-0,,,,0,0,0,0,0,0.254,0.996,0.22,1.371
+39,2026-06-21,Uruguay vs Cape Verde,2-0,Agustin Canobbio,2-2,Maxi Araujo; Agustin Canobbio; Kevin Pina; Helio Varela,,,0,0,1,0,10,0.243,1.031,0.23,1.413
+40,2026-06-21,New Zealand vs Egypt,0-1,Mohamed Salah,1-3,Finn Surman; Mostafa Ziko; Mohamed Salah; Mahmoud Trezeguet,,,1,0,1,0,20,0.597,0.259,0.088,0.516
+41,2026-06-22,Argentina vs Austria,1-0,Lionel Messi,2-0,Lionel Messi,,,1,0,1,0,20,0.615,0.235,0.08,0.486
+42,2026-06-22,France vs Iraq,2-0,Kylian Mbappe,3-0,Kylian Mbappe; Ousmane Dembele,,,1,0,1,0,20,0.87,0.029,0.009,0.14
+43,2026-06-22,Norway vs Senegal,1-1,Erling Haaland,3-2,Erling Haaland; Marcus Holmgren Pedersen; Ismaila Sarr,,,0,0,1,0,10,0.421,0.508,0.196,0.865
+44,2026-06-22,Jordan vs Algeria,0-1,Mohamed Amoura,1-2,Nizar Al-Rashdan; Nadhir Benbouali; Amine Gouiri,,,1,0,0,0,10,0.544,0.327,0.114,0.609
+45,2026-06-23,Portugal vs Uzbekistan,2-0,Cristiano Ronaldo,5-0,Cristiano Ronaldo; Rafael Leao; Nuno Mendes,,,1,0,1,0,20,0.782,0.081,0.025,0.246
+46,2026-06-23,England vs Ghana,3-0,Harry Kane,0-0,,,,0,0,0,0,0,0.132,1.441,0.344,2.025
+47,2026-06-23,Panama vs Croatia,0-2,Ante Budimir,0-1,Ante Budimir,,,1,0,1,0,20,0.638,0.213,0.069,0.449
+48,2026-06-23,Colombia vs DR Congo,2-0,Luis Diaz,1-0,Daniel Munoz,,,1,0,0,0,10,0.682,0.165,0.054,0.383
+49,2026-06-24,Switzerland vs Canada,1-1,Breel Embolo,2-1,Ruben Vargas; Johan Manzambi; Promise David,,,0,0,0,0,0,0.392,0.559,0.217,0.936
+50,2026-06-24,Bosnia vs Qatar,2-0,Ermedin Demirovic,3-1,Kerim Alajbegovic; Ermin Mahmic; Hassan Al-Haydos; Sultan Al-Brake,,,1,0,0,0,10,0.612,0.235,0.083,0.491
+51,2026-06-24,Scotland vs Brazil,0-1,Vinicius Junior,0-3,Vinicius Junior; Matheus Cunha,,,1,0,1,0,20,0.658,0.189,0.063,0.419
+52,2026-06-24,Morocco vs Haiti,2-0,Ismael Saibari,4-2,Achraf Hakimi; Ismael Saibari; Soufiane Rahimi; Yassine Gessime; Wilson Isidor,,,1,0,1,0,20,0.782,0.079,0.025,0.246
+53,2026-06-24,Czechia vs Mexico,0-1,Cesar Montes,0-3,Mateo Chavez; Julian Quinones; Alvaro Fidalgo,,,1,0,0,0,10,0.556,0.303,0.112,0.587
+54,2026-06-24,South Africa vs South Korea,0-1,Son Heung-min,1-0,Thapelo Maseko,,,0,0,0,0,0,0.137,1.14,0.516,1.991
+55,2026-06-25,Ecuador vs Germany,0-1,Felix Nmecha,2-1,Nilson Angulo; Gonzalo Plata; Leroy Sane,,,0,0,0,0,0,0.251,0.843,0.36,1.383
+56,2026-06-25,Curacao vs Ivory Coast,0-2,Amad Diallo,0-2,Nicolas Pepe,,,1,1,0,0,30,0.761,0.093,0.03,0.273
+57,2026-06-25,Japan vs Sweden,2-1,Ayase Ueda,1-1,Daizen Maeda; Anthony Elanga,,,0,0,0,0,0,0.31,0.788,0.155,1.172
+58,2026-06-25,Tunisia vs Netherlands,0-2,Memphis Depay,1-3,Hazem Mastouri; Ellyes Skhiri; Brian Brobbey; Jan Paul van Hecke,,,1,0,0,0,10,0.813,0.06,0.018,0.207
+59,2026-06-25,Turkey vs USA,1-1,Ricardo Pepi,3-2,Arda Guler; Baris Alper Yilmaz; Kaan Ayhan; Auston Trusty; Sebastian Berhalter,,,0,0,0,0,0,0.31,0.713,0.3,1.17
+60,2026-06-25,Paraguay vs Australia,1-1,Antonio Sanabria,0-0,,,,1,0,0,0,10,0.459,0.439,0.073,0.778
+61,2026-06-26,Norway vs France,1-3,Kylian Mbappe,1-4,Ousmane Dembele; Desire Doue; Thelo Aasgaard,,,1,0,0,0,10,0.539,0.332,0.117,0.618
+62,2026-06-26,Senegal vs Iraq,2-0,Sadio Mane,5-0,Habib Diarra; Ismaila Sarr; Idrissa Gana Gueye; Iliman Ndiaye,,,1,0,0,0,10,0.689,0.159,0.051,0.373
+63,2026-06-26,Cape Verde vs Saudi Arabia,1-1,Dailon Livramento,0-0,,,,1,0,0,0,10,0.333,0.668,0.112,1.1
+64,2026-06-26,Uruguay vs Spain,0-2,Mikel Oyarzabal,0-1,Alex Baena,,,1,0,0,0,10,0.712,0.133,0.045,0.34
+65,2026-06-26,Egypt vs Iran,1-0,Mohamed Salah,1-1,Mahmoud Saber; Ramin Rezaeian,,,0,0,0,0,0,0.392,0.556,0.093,0.936
+66,2026-06-26,New Zealand vs Belgium,0-3,Kevin De Bruyne,1-5,Elijah Just; Leandro Trossard; Kevin De Bruyne; Romelu Lukaku; Alexis Saelemaekers,,,1,0,1,0,20,0.79,0.071,0.024,0.236
+67,2026-06-27,Panama vs England,0-2,Harry Kane,0-2,Jude Bellingham; Harry Kane,,,1,1,1,0,40,0.791,0.074,0.022,0.234
+68,2026-06-27,Croatia vs Ghana,2-0,Petar Musa,2-1,Petar Sucic; Nikola Vlasic; Derrick Luckassen,,,1,0,0,0,10,0.598,0.262,0.086,0.514
+69,2026-06-27,Colombia vs Portugal,2-1,Luis Diaz,0-0,,,,0,0,0,0,0,0.317,0.703,0.118,1.149
+70,2026-06-27,DR Congo vs Uzbekistan,0-0,No Goal Scorers,3-1,Yoane Wissa; Fiston Mayele; Eldor Shomurodov,,,0,0,0,0,0,0.41,0.535,0.197,0.891
+71,2026-06-27,Algeria vs Austria,1-2,Marko Arnautovic,3-3,Rafik Belghali; Riyad Mahrez; Marko Arnautovic; Marcel Sabitzer; Sasa Kalajdzic,,,0,0,1,0,10,0.469,0.43,0.074,0.756
+72,2026-06-27,Jordan vs Argentina,0-3,Lionel Messi,1-3,Musa Al-Taamari; Giovani Lo Celso; Lautaro Martinez; Lionel Messi,,,1,0,1,0,20,0.862,0.031,0.01,0.149
+73,2026-06-28,South Africa vs Canada,0-2,Jonathan David,0-1,Stephen Eustaquio,NT,NT,1,0,0,1,20,0.53,0.352,0.119,0.635
+74,2026-06-29,Germany vs Paraguay,2-0,Kai Havertz,1-1,Kai Havertz; Julio Enciso,NT,PENS,0,0,1,0,10,0.261,0.961,0.207,1.345
+75,2026-06-29,Netherlands vs Morocco,1-1,Cody Gakpo,1-1,Cody Gakpo; Issa Diop,PENS,PENS,0,0,1,1,20,0.366,0.614,0.106,1.004
+76,2026-06-29,Brazil vs Japan,1-1,Vinicius Junior,2-1,Casemiro; Gabriel Martinelli; Kaishu Sano,PENS,NT,1,0,0,0,10,0.46,0.445,0.167,0.776
+77,2026-06-30,France vs Sweden,2-0,Kylian Mbappe,3-0,Kylian Mbappe; Bradley Barcola,NT,NT,1,0,1,1,30,0.757,0.094,0.032,0.279
+78,2026-06-30,Ivory Coast vs Norway,1-2,Erling Haaland,1-2,Amad Diallo; Antonio Nusa; Erling Haaland,NT,NT,1,1,1,1,50,0.496,0.389,0.145,0.701
+79,2026-06-30,Mexico vs Ecuador,1-0,Raul Jimenez,2-0,Julian Quinones; Raul Jimenez,NT,NT,1,0,1,1,30,0.439,0.488,0.176,0.824
+80,2026-07-01,England vs DR Congo,2-0,Harry Kane,2-1,Harry Kane; Brian Cipenga,NT,NT,1,0,1,1,30,0.74,0.11,0.036,0.301
+81,2026-07-01,USA vs Bosnia,2-1,Folarin Balogun,2-0,Folarin Balogun; Malik Tillman,NT,NT,1,0,1,1,30,0.66,0.184,0.062,0.415
+82,2026-07-01,Belgium vs Senegal,1-1,Kevin De Bruyne,3-2,Romelu Lukaku; Youri Tielemans; Habib Diarra; Ismaila Sarr,PENS,ET,1,0,0,0,10,0.454,0.462,0.166,0.789
+83,2026-07-02,Portugal vs Croatia,1-0,Cristiano Ronaldo,2-1,Cristiano Ronaldo; Goncalo Ramos; Ivan Perisic,NT,NT,1,0,1,1,30,0.499,0.392,0.139,0.695
+84,2026-07-02,Spain vs Austria,2-0,Mikel Oyarzabal,3-0,Mikel Oyarzabal; Pedro Porro,NT,NT,1,0,1,1,30,0.718,0.133,0.041,0.331
+85,2026-07-02,Switzerland vs Algeria,2-1,Breel Embolo,2-0,Breel Embolo; Dan Ndoye,NT,NT,1,0,1,1,30,0.474,0.429,0.155,0.747
+86,2026-07-03,Argentina vs Cape Verde,3-0,Lionel Messi,3-2,Lionel Messi; Lisandro Martinez; Diney; Deroy Duarte; Sidny Lopes Cabral,NT,ET,1,0,1,0,20,0.831,0.048,0.015,0.185
+87,2026-07-03,Colombia vs Ghana,2-1,Luis Diaz,1-0,Jhon Arias,NT,NT,1,0,0,1,20,0.627,0.22,0.076,0.467
+88,2026-07-03,Australia vs Egypt,1-1,Nestory Irankunda,1-1,Mohamed Hany; Emam Ashour,PENS,PENS,1,1,0,1,40,0.406,0.529,0.088,0.901
+89,2026-07-04,Paraguay vs France,0-2,Kylian Mbappe,0-1,Kylian Mbappe,NT,NT,1,0,1,1,30,0.789,0.074,0.023,0.237
+90,2026-07-04,Canada vs Morocco,0-1,Ismael Saibari,0-3,Azzedine Ounahi; Soufiane Rahimi,NT,NT,1,0,0,1,20,0.505,0.386,0.134,0.683
+91,2026-07-05,Brazil vs Norway,2-1,Vinicius Junior,1-2,Neymar Jr; Erling Haaland,NT,NT,0,0,0,1,10,0.223,0.908,0.393,1.5
+92,2026-07-05,Mexico vs England,0-1,Harry Kane,2-3,Julian Quinones; Raul Jimenez; Jude Bellingham; Harry Kane,NT,NT,1,0,1,1,30,0.381,0.585,0.221,0.966
+93,2026-07-06,Portugal vs Spain,0-1,Mikel Oyarzabal,0-1,Mikel Merino,NT,NT,1,1,0,1,40,0.547,0.326,0.111,0.602
+94,2026-07-06,USA vs Belgium,1-1,Romelu Lukaku,1-4,Malik Tillman; Charles De Ketelaere; Hans Vanaken; Romelu Lukaku,PENS,NT,1,0,1,0,20,0.403,0.538,0.211,0.909
+95,2026-07-07,Argentina vs Egypt,1-0,Lionel Messi,3-2,Lionel Messi; Enzo Fernandez; Cristian Romero; Yasser Ibrahim; Mostafa Ziko,NT,NT,1,0,1,1,30,0.682,0.165,0.053,0.382
+96,2026-07-07,Switzerland vs Colombia,0-1,Luis Diaz,0-0,,NT,PENS,0,0,0,0,0,0.378,0.597,0.105,0.973
+97,2026-07-09,France vs Morocco,2-0,Kylian Mbappe,2-0,Kylian Mbappe; Ousmane Dembele,NT,NT,1,1,1,1,50,0.555,0.313,0.107,0.588
+98,2026-07-10,Spain vs Belgium,1-1,Mikel Oyarzabal,2-1,Fabian Ruiz; Mikel Merino; Charles De Ketelaere,PENS,NT,1,0,0,0,10,0.583,0.274,0.096,0.54
+99,2026-07-11,Norway vs England,0-0,No Goal Scorers,1-2,Andreas Schjelderup; Jude Bellingham,PENS,ET,0,0,0,0,0,0.478,0.416,0.156,0.738
+100,2026-07-11,Argentina vs Switzerland,2-0,Lionel Messi,3-1,Alexis Mac Allister; Julian Alvarez; Lautaro Martinez; Dan Ndoye,NT,ET,1,0,0,0,10,0.572,0.291,0.099,0.558
+101,2026-07-14,France vs Spain,0-0,No Goal Scorers,0-2,Mikel Oyarzabal; Pedro Porro,PENS,NT,0,0,0,0,0,0.345,0.645,0.259,1.064
+102,2026-07-15,England vs Argentina,1-1,Jude Bellingham,1-2,Anthony Gordon; Enzo Fernandez; Lautaro Martinez,PENS,NT,0,0,0,0,0,0.344,0.652,0.253,1.068
+103,2026-07-18,France vs England,2-1,Kylian Mbappe,4-6,Kylian Mbappe; Bradley Barcola; Ousmane Dembele; Declan Rice; Ezri Konsa; Bukayo Saka; Jude Bellingham,NT,NT,0,0,1,1,20,0.252,0.847,0.375,1.379
+104,2026-07-19,Spain vs Argentina,1-1,Julian Alvarez,1-0,Ferran Torres,PENS,ET,0,0,0,0,0,0.359,0.626,0.236,1.024
